@@ -33,3 +33,4 @@
 - [Troubleshooting guide](https://allen-service.ir/troubleshooting.html)
 - [Espresso pump guide — vibration vs rotary](https://allen-service.ir/espresso-pump-guide.html)
 - [Pump airlock — pump runs but no water](https://allen-service.ir/pump-airlock-guide.html)
+- [Backflush with cleaning powder — step by step](https://allen-service.ir/backflush-guide.html)
